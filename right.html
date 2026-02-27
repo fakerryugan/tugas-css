@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Pembelajaran Pemula</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color:#f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        fieldset {
+            border: none;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            max-width: 450px;
+            width: 100%;
+            position: relative;
+        }
+
+        legend {
+            font-weight: 800;
+            color: white;
+            background:#27ae60;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: absolute;
+            top: -18px;
+            left: 20px;
+            box-shadow: 0 4px 10px rgba(39, 174, 96, 0.3);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #2c3e50;
+            padding: 14px 18px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        a::before {
+            content: "→";
+            margin-right: 12px;
+            color:#27ae60;
+            transition: transform 0.3s ease;
+        }
+
+        a:hover {
+            background-color: #ffffff;
+            color:#27ae60;
+            border-color: #27ae60;
+            transform: translateX(8px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        a:hover::before {
+            transform: translateX(4px);
+        }
+    </style>
+</head>
+<body>
+
+    <fieldset>
+        <legend>Kurikulum Web Developer</legend>
+        <ul>
+            <li><a href="https://www.w3schools.com/html/" target="_blank">HTML5 Dasar</a></li>
+            <li><a href="https://www.w3schools.com/css/" target="_blank">CSS3 Modern</a></li>
+            <li><a href="https://www.w3schools.com/js/" target="_blank">JavaScript ES6</a></li>
+            <li><a href="https://www.w3schools.com/sql/" target="_blank">SQL & Database</a></li>
+            <li><a href="https://www.w3schools.com/php/" target="_blank">PHP Backend</a></li>
+        </ul>
+    </fieldset>
+
+</body>
+</html>
